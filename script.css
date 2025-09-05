@@ -1,0 +1,107 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9fff9;
+  color: #063;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(135deg, #1b8c5d, #0b3d2e);
+  color: white;
+  padding: 20px;
+}
+
+h1, h2 {
+  margin: 10px 0;
+}
+
+/* Responsive Demo */
+.responsive-demo .cards {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border: 2px solid #1b8c5d;
+  padding: 20px;
+  flex: 1 1 150px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Carousel */
+.carousel {
+  position: relative;
+  max-width: 600px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.carousel-images {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel img {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1b8c5d;
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* API Section */
+.api-section button {
+  padding: 10px 20px;
+  background: #1b8c5d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.api-section p {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background: #0b3d2e;
+  color: white;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 20px;
+  }
+  .carousel img {
+    height: 200px;
+    object-fit: cover;
+  }
+}
